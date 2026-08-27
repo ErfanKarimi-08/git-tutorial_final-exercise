@@ -14,3 +14,4 @@ This project is used to practice Git and GitHub collaboration workflows.
 5. Wait for review and address any feedback.
 
 rebase demo
+check CI
